@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Music</string>
+    <string name="notification_channel_name">Musik-Wiedergabe</string>
+    <string name="notification_channel_description">Benachrichtigung für die Musik-Wiedergabe</string>
+</resources>
