@@ -31,11 +31,22 @@ Ein einfacher Android Music Player, den ich gebaut habe, um lokale Musik auf dem
 
 ## Screenshots
 
-<p float="left">
-  <img src="https://github.com/user-attachments/assets/d9606f75-a3ba-4d69-8b02-64add5bbe25e" width="250"/>
-  <img src="https://github.com/user-attachments/assets/a732cc2e-a59b-47f5-8f52-befca11ba1b5" width="250"/>
-  <img src="https://github.com/user-attachments/assets/b5b24d1b-2f24-4bbf-802c-2830b8c0e8cd" width="250"/>
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <b>Player</b><br/>
+      <img src="https://github.com/user-attachments/assets/d9606f75-a3ba-4d69-8b02-64add5bbe25e" width="250"/>
+    </td>
+    <td align="center">
+      <b>Playlist</b><br/>
+      <img src="https://github.com/user-attachments/assets/a732cc2e-a59b-47f5-8f52-befca11ba1b5" width="250"/>
+    </td>
+    <td align="center">
+      <b>Library</b><br/>
+      <img src="https://github.com/user-attachments/assets/b5b24d1b-2f24-4bbf-802c-2830b8c0e8cd" width="250"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
